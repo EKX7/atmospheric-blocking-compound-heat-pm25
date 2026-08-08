@@ -1,0 +1,10 @@
+numpy
+pandas
+xarray
+scipy
+statsmodels
+matplotlib
+cartopy
+netcdf4
+h5py
+rasterio

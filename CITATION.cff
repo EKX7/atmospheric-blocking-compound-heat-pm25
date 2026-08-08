@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Atmospheric blocking organizes compound heat–PM2.5 exposure across the extratropics"
+authors:
+  - family-names: Fan
+    given-names: Dongchen
+version: 1.0.0
+license: MIT
+message: "Please cite the associated manuscript and Zenodo archive."

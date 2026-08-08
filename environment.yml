@@ -1,0 +1,15 @@
+name: blocking-chpe-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - xarray
+  - scipy
+  - statsmodels
+  - matplotlib
+  - cartopy
+  - netcdf4
+  - h5py
+  - rasterio
